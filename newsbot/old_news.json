@@ -1,0 +1,22 @@
+{
+    "scraped_on_date": "22-01-2026",
+    "scraped_on_time": "02:49:43",
+    "total_news": 3,
+    "news": [
+        {
+            "title": "Gold holds firm near $4,770 as Trump softens Greenland stance",
+            "source_text": "FXStreet",
+            "source_url": "https://www.fxstreet.com/news/gold-holds-firm-near-4-770-as-trump-softens-greenland-stance-202601212113"
+        },
+        {
+            "title": "Australia's unemployment rate expected to tick higher in December",
+            "source_text": "FXStreet",
+            "source_url": "https://www.fxstreet.com/news/australias-unemployment-rate-expected-to-tick-higher-in-december-202601212030"
+        },
+        {
+            "title": "USD/JPY steadies near 158.00 as Japan’s fiscal worries weigh on the Yen",
+            "source_text": "FXStreet",
+            "source_url": "https://www.fxstreet.com/news/usd-jpy-steadies-near-15800-as-japans-fiscal-worries-weigh-on-the-yen-202601211852"
+        }
+    ]
+}
